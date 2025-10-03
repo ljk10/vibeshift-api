@@ -1,0 +1,88 @@
+:root {
+  --primary-color: #fdd835; /* A strong, vibrant yellow */
+  --background-color: #121212; /* Dark charcoal */
+  --card-bg-color: #1E1E1E; /* A slightly lighter black for cards and surfaces */
+  --text-color: #FFFFFF;
+  --text-secondary: #aaaaaa;
+  --font-family: 'Poppins', sans-serif;
+}
+
+body {
+  font-family: var(--font-family);
+  margin: 0;
+  background: var(--background-color);
+  color: var(--text-color);
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: var(--primary-color);
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* --- MUI Component Overrides for Dark Theme --- */
+.MuiPaper-root {
+  background-color: var(--card-bg-color) !important;
+  color: var(--text-color) !important;
+}
+
+.MuiAppBar-root {
+  background-color: var(--card-bg-color) !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2) !important;
+}
+
+.MuiTypography-root, .MuiButton-root, .MuiFormControlLabel-label {
+  color: var(--text-color) !important;
+}
+
+.MuiOutlinedInput-root .MuiOutlinedInput-notchedOutline {
+  border-color: var(--text-secondary) !important;
+}
+
+/* --- THIS IS THE FIX FOR THE INPUT TEXT --- */
+.MuiInputBase-input {
+  color: var(--text-color) !important; /* Makes user-entered text white */
+}
+
+.MuiInputLabel-root {
+  color: var(--text-secondary) !important; /* Makes the label text visible */
+}
+/* ------------------------------------------- */
+
+.MuiInputLabel-root.Mui-focused {
+  color: var(--primary-color) !important;
+}
+
+.MuiCheckbox-root.Mui-checked {
+  color: var(--primary-color) !important;
+}
+
+.MuiButton-contained {
+  background-color: var(--primary-color) !important;
+  color: #000 !important; /* Black text on yellow button */
+  font-weight: bold !important;
+}
+
+/* --- Custom Component Styles --- */
+.container {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 1rem;
+}
+
+.gig-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid #333;
+}
+.gig-item:last-child {
+  border-bottom: none;
+}
